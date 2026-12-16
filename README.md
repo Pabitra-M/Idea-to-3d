@@ -4,17 +4,11 @@
 
 [Install the skill](#install-in-codex) · [Download the interactive demo](https://github.com/Pabitra-M/Idea-to-3d/releases/latest/download/camera-rail-demo.zip) · [See the example source](skills/idea-to-3d/assets/starter/model.py) · [MIT license](LICENSE)
 
-![A macro camera mounted on a screw-driven rail in the interactive viewer, with play controls and a selectable parts list](docs/preview.png)
-
 ## Try it before installing
 
 [Download the camera rail demo](https://github.com/Pabitra-M/Idea-to-3d/releases/latest/download/camera-rail-demo.zip), unzip it and open **viewer.html** in a WebGL 2 browser. The viewer runs offline with no Python, Node.js or CAD installation.
 
 Press **Play** to move the camera. Pause halfway and select **Carriage** to see 80 mm of travel. Select **Spindle** to see 10 turns in the drive direction. The example uses an 8 mm lead and 160 mm of travel.
-
-| Cutaway · reveal the rotor | Exploded view · inspect the 29 parts |
-| --- | --- |
-| ![Camera rail with the drive cover hidden to show the brass rotor](docs/cutaway.png) | ![Camera body, lens, carriage, bearings and rails separated for inspection](docs/exploded.png) |
 
 ## Install in Codex
 
