@@ -2,13 +2,13 @@
 
 **A Codex skill for turning a sketch, photo or short description into an editable 3D model.** Ask Codex to show how the parts fit, animate a mechanism, or export the design for another CAD tool.
 
-[Install the skill](#install-in-codex) · [Download the interactive demo](https://github.com/Pabitra-M/-Idea-to-3d/releases/latest/download/camera-rail-demo.zip) · [See the example source](skills/idea-to-3d/assets/starter/model.py) · [MIT license](LICENSE)
+[Install the skill](#install-in-codex) · [Download the interactive demo](https://github.com/Pabitra-M/Idea-to-3d/releases/latest/download/camera-rail-demo.zip) · [See the example source](skills/idea-to-3d/assets/starter/model.py) · [MIT license](LICENSE)
 
 ![A macro camera mounted on a screw-driven rail in the interactive viewer, with play controls and a selectable parts list](docs/preview.png)
 
 ## Try it before installing
 
-[Download the camera rail demo](https://github.com/Pabitra-M/-Idea-to-3d/releases/latest/download/camera-rail-demo.zip), unzip it and open **viewer.html** in a WebGL 2 browser. The viewer runs offline with no Python, Node.js or CAD installation.
+[Download the camera rail demo](https://github.com/Pabitra-M/Idea-to-3d/releases/latest/download/camera-rail-demo.zip), unzip it and open **viewer.html** in a WebGL 2 browser. The viewer runs offline with no Python, Node.js or CAD installation.
 
 Press **Play** to move the camera. Pause halfway and select **Carriage** to see 80 mm of travel. Select **Spindle** to see 10 turns in the drive direction. The example uses an 8 mm lead and 160 mm of travel.
 
@@ -21,7 +21,7 @@ Press **Play** to move the camera. Pause halfway and select **Carriage** to see 
 Paste this into Codex to install from GitHub.
 
 ```text
-$skill-installer Install the skill from https://github.com/Pabitra-M/-Idea-to-3d/tree/main/skills/idea-to-3d
+$skill-installer Install the skill from https://github.com/Pabitra-M/Idea-to-3d/tree/main/skills/idea-to-3d
 ```
 
 If the skill does not appear in the skills menu, restart Codex.
@@ -29,7 +29,7 @@ If the skill does not appear in the skills menu, restart Codex.
 <details>
 <summary>Manual installation on Windows, macOS or Linux</summary>
 
-1. Download [idea-to-3d.zip](https://github.com/Pabitra-M/-Idea-to-3d/releases/latest/download/idea-to-3d.zip) and extract it.
+1. Download [idea-to-3d.zip](https://github.com/Pabitra-M/Idea-to-3d/releases/latest/download/idea-to-3d.zip) and extract it.
 2. Copy the **idea-to-3d** folder into the user skills directory below. Create the directory if needed.
 3. Check that the path ends in `idea-to-3d/SKILL.md`, with only one `idea-to-3d` folder.
 
