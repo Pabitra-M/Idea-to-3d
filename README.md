@@ -1,13 +1,20 @@
-# Idea to 3D
+<h1 align="center">Idea to 3D</h1>
 
-**A Codex skill for turning a sketch, photo or short description into an editable 3D model.** Ask Codex to show how the parts fit, animate a mechanism, or export the design for another CAD tool.
+<p align="center"><strong>Turn a sketch, photo or short description into an editable 3D model with Codex.</strong></p>
 
-<p>
-  <a href="#install-in-codex"><img src="badges/install.svg" alt="Install skill" width="135" height="40"></a>
-  <a href="https://github.com/Pabitra-M/Idea-to-3d/releases/latest/download/camera-rail-demo.zip"><img src="badges/download.svg" alt="Download demo" width="170" height="40"></a>
-  <a href="skills/idea-to-3d/assets/starter/model.py"><img src="badges/source.svg" alt="Example source" width="168" height="40"></a>
-  <a href="LICENSE"><img src="badges/license.svg" alt="MIT license" width="136" height="40"></a>
+<p align="center">
+  Explore moving parts, open a cutaway or pull an assembly apart in an interactive viewer.
+  Export STEP files for CAD or a GLB model for the web.
 </p>
+
+<p align="center">
+  <a href="https://github.com/Pabitra-M/Idea-to-3d/releases/latest/download/camera-rail-demo.zip"><img src="badges/download.svg" width="174" height="28" alt="Download the 3D demo"></a>
+  <a href="#install-in-codex"><img src="badges/install.svg" width="144" height="28" alt="Install in Codex"></a>
+  <a href="skills/idea-to-3d/assets/starter/model.py"><img src="badges/source.svg" width="168" height="28" alt="View Python source"></a>
+  <a href="LICENSE"><img src="badges/license.svg" width="144" height="28" alt="MIT license"></a>
+</p>
+
+---
 
 ## Try it before installing
 

@@ -1,17 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40" role="img" aria-label="MIT license">
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="28" viewBox="0 0 144 28" role="img" aria-label="MIT license">
   <title>MIT license</title>
-  <defs>
-    <linearGradient id="fill" x2="0" y2="1">
-      <stop stop-color="#FFE19B"/>
-      <stop offset="1" stop-color="#FFC565"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="2" width="134" height="36" rx="9" fill="url(#fill)" stroke="#101928" stroke-opacity=".14"/>
-  <g fill="#101B30">
-    <g transform="translate(12 10) scale(.83333)" fill="none" stroke="#101B30" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M12 2.5 4 6v5.5c0 4.2 3.4 7.9 8 10 4.6-2.1 8-5.8 8-10V6z"/><path d="m8.3 11.7 2.6 2.6 4.9-5"/>
-    </g>
-    <path d="M41 10v20" stroke="#101B30" stroke-opacity=".2"/>
-    <text x="87.5" y="25" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">MIT license</text>
+  <rect width="96" height="28" fill="#555"/>
+  <rect x="96" width="48" height="28" fill="#ed8000"/>
+  <path d="m16 6-7 3v5c0 4 4 7 7 8 3-1 7-4 7-8V9z" fill="white"/><path d="m12.5 14 2.5 2.5 4.5-5" stroke="#555" fill="none" stroke-width="1.6"/>
+  <g font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="middle" fill="#fff">
+    <text x="58" y="18">LICENSE</text>
+    <text x="120" y="18" font-weight="700">MIT</text>
   </g>
 </svg>

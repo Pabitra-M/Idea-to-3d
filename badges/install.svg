@@ -1,17 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="135" height="40" viewBox="0 0 135 40" role="img" aria-label="Install skill">
-  <title>Install skill</title>
-  <defs>
-    <linearGradient id="fill" x2="0" y2="1">
-      <stop stop-color="#6EF1CC"/>
-      <stop offset="1" stop-color="#35DCAC"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="2" width="133" height="36" rx="9" fill="url(#fill)" stroke="#101928" stroke-opacity=".14"/>
-  <g fill="#101B30">
-    <g transform="translate(12 10) scale(.83333)" fill="none" stroke="#101B30" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-      <path d="m4 6 6 6-6 6m9-1h7"/>
-    </g>
-    <path d="M41 10v20" stroke="#101B30" stroke-opacity=".2"/>
-    <text x="87" y="25" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Install skill</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="28" viewBox="0 0 144 28" role="img" aria-label="Install in Codex">
+  <title>Install in Codex</title>
+  <rect width="79" height="28" fill="#555"/>
+  <rect x="79" width="65" height="28" fill="#0078d4"/>
+  <g font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="middle" fill="#fff">
+    <text x="39.5" y="18">INSTALL</text>
+    <text x="111.5" y="18" font-weight="700">CODEX</text>
   </g>
 </svg>
