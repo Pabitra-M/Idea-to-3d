@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="40" viewBox="0 0 170 40" role="img" aria-label="Download demo">
+  <title>Download demo</title>
+  <defs>
+    <linearGradient id="fill" x2="0" y2="1">
+      <stop stop-color="#89DDFF"/>
+      <stop offset="1" stop-color="#55C4FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="2" width="168" height="36" rx="9" fill="url(#fill)" stroke="#101928" stroke-opacity=".14"/>
+  <g fill="#101B30">
+    <g transform="translate(12 10) scale(.83333)" fill="none" stroke="#101B30" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3v11m-4-4 4 4 4-4M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>
+    </g>
+    <path d="M41 10v20" stroke="#101B30" stroke-opacity=".2"/>
+    <text x="104.5" y="25" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Download demo</text>
+  </g>
+</svg>

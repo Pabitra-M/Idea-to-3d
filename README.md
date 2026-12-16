@@ -2,7 +2,12 @@
 
 **A Codex skill for turning a sketch, photo or short description into an editable 3D model.** Ask Codex to show how the parts fit, animate a mechanism, or export the design for another CAD tool.
 
-[Install the skill](#install-in-codex) · [Download the interactive demo](https://github.com/Pabitra-M/Idea-to-3d/releases/latest/download/camera-rail-demo.zip) · [See the example source](skills/idea-to-3d/assets/starter/model.py) · [MIT license](LICENSE)
+<p>
+  <a href="#install-in-codex"><img src="badges/install.svg" alt="Install skill" width="135" height="40"></a>
+  <a href="https://github.com/Pabitra-M/Idea-to-3d/releases/latest/download/camera-rail-demo.zip"><img src="badges/download.svg" alt="Download demo" width="170" height="40"></a>
+  <a href="skills/idea-to-3d/assets/starter/model.py"><img src="badges/source.svg" alt="Example source" width="168" height="40"></a>
+  <a href="LICENSE"><img src="badges/license.svg" alt="MIT license" width="136" height="40"></a>
+</p>
 
 ## Try it before installing
 
