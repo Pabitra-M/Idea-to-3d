@@ -1,0 +1,6 @@
+{
+  "name": "idea-to-3d-study",
+  "private": true,
+  "scripts": {"viewer": "node build.mjs"},
+  "dependencies": {"three": "0.183.2", "esbuild": "0.28.2"}
+}

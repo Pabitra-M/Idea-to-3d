@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3D study</title>
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;color:#142f36;font:15px/1.45 system-ui,sans-serif;background:#fff}
+main{display:grid;grid-template-columns:minmax(0,1fr) 300px;min-height:480px;height:100dvh}
+section{display:flex;flex-direction:column;min-width:0;background:radial-gradient(ellipse at 45% 38%,#fbfcfc,#d5e2e5)}
+h1,h2,p{margin:0}h1{font-size:clamp(20px,2vw,30px);letter-spacing:-.04em}
+h2{font-size:20px;margin-bottom:6px}aside{padding:25px 20px;display:flex;flex-direction:column;min-height:0}
+small{display:block;font-size:11px;font-weight:700;letter-spacing:1.6px;color:#087668;margin-bottom:5px}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 24px;flex-wrap:wrap}
+nav{display:flex;gap:5px}button,input{cursor:pointer;font:inherit;color:inherit;border:1px solid #cbd8da;border-radius:8px;background:white;padding:9px 11px;font-size:13px}
+button{font-weight:620}button:hover{background:#e8f5f3}button[aria-pressed=true],#play{background:#085e56;color:white;border-color:#085e56}
+#stage{position:relative;flex:1;min-height:240px}canvas{width:100%;height:100%;position:absolute;cursor:grab;touch-action:none}
+#busy{position:absolute;inset:45% 0 auto;text-align:center}
+input[type=range]{accent-color:#027969;min-width:40px;flex:1;padding:0}
+p{color:#48616a;font-size:14px}#detail{padding:14px;background:#eff6f5;border-radius:12px;margin-bottom:18px}
+#readout{display:block;font:13px/1.6 monospace;color:#135952;margin-top:10px}
+#list{overflow:auto;margin-top:10px}#list button{display:flex;gap:10px;width:100%;align-items:center;text-align:left;border:none}i{width:11px;height:11px;border-radius:3px;flex:none}
+#search{cursor:text}#hint{font-size:12px;text-align:center}output{font-size:13px;font-variant-numeric:tabular-nums}
+@media(max-width:800px){main{display:block}section{height:68dvh;min-height:480px}aside{padding:15px}header,footer{padding:12px;gap:8px}button{padding:8px}#list{max-height:280px}}
+</style></head><body>
+<main><section><header><div><small>3D CONCEPT</small><h1 id="title"></h1></div>
+<nav><button id="reset">Fit</button><button id="cover">Cutaway</button><button id="explode">Explode</button></nav></header>
+<div id="stage"><canvas id="model" aria-label="Interactive assembly"></canvas><div id="busy">Opening model…</div></div>
+<p id="hint">Drag to orbit · Scroll to zoom · Select a part</p>
+<footer><button id="play">Play</button><button id="home">Start</button><input type="range" aria-label="Travel" id="time" min="0" max="1000" value="0"><output id="progress"></output></footer>
+</section><aside>
+<small id="counter">COMPONENTS</small>
+<div id="detail"><h2 id="label"></h2><p id="job"></p><output id="readout"></output></div>
+<input id="search" type="search" placeholder="Find a component" aria-label="Find a component"><div id="list"></div>
+</aside></main>
+<script>/*BUNDLE*/</script></body></html>

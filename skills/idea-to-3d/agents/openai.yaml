@@ -1,0 +1,4 @@
+interface:
+  display_name: "Idea to 3D"
+  short_description: "Build and test detailed 3D designs from ideas or sketches"
+  default_prompt: "Use $idea-to-3d to turn my idea into a detailed 3D model, show how it works and review it against a 9/10 quality target."
